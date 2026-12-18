@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** Start9 now maintains the Linkwarden package
+> for StartOS at <https://github.com/Start9Labs/linkwarden-startos>. Open issues
+> and pull requests there. This copy is kept for its history and is frozen at
+> 2.16.3 (October 2026).
+
 <p align="center">
   <img src="icon.png" alt="Linkwarden Logo" width="21%">
 </p>
